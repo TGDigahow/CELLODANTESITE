@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Novo disco LO-FI...IO do Cello Dante - Uma experiência musical única">
+    <title>LO-FI...IO | Cello Dante</title>
+    <link rel="icon" type="image/png" href="images/logotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .landing {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .landing::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 30% 50%, rgba(102, 126, 234, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(118, 75, 162, 0.3) 0%, transparent 50%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-20px) scale(1.1); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            max-width: 900px;
+            padding: 40px;
+        }
+
+        /* Cosmic background */
+        .cosmos {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        #starfield {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .planet {
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            right: -80px;
+            bottom: -80px;
+            background: radial-gradient(circle at 35% 35%, #9fd3ff, #5f6fb3 45%, #2b2d55 70%, #141634 100%);
+            border-radius: 50%;
+            box-shadow: inset -20px -30px 80px rgba(0,0,0,0.4), 0 30px 120px rgba(0, 210, 255, 0.15);
+            animation: drift 30s ease-in-out infinite;
+            opacity: 0.85;
+        }
+
+        .planet::after {
+            content: '';
+            position: absolute;
+            inset: -20px;
+            border-radius: 50%;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.15), rgba(255,255,255,0) 60%);
+            filter: blur(10px);
+        }
+
+        .ring {
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            right: -160px;
+            bottom: 10px;
+            border-radius: 50%;
+            transform: rotate(-18deg);
+            box-shadow: 0 0 0 2px rgba(255,255,255,0.06) inset, 0 0 60px rgba(102, 126, 234, 0.15) inset;
+            background: conic-gradient(from 0deg, rgba(255,255,255,0) 0 40%, rgba(255,255,255,0.18) 55%, rgba(255,255,255,0) 70%);
+            backdrop-filter: blur(1px);
+            animation: ringGlow 12s ease-in-out infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes drift {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-15px, 10px) scale(1.02); }
+        }
+
+        @keyframes ringGlow {
+            0%, 100% { filter: drop-shadow(0 0 0 rgba(102,126,234,0.0)); }
+            50% { filter: drop-shadow(0 0 12px rgba(102,126,234,0.35)); }
+        }
+
+        .pulse {
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 6rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .subtitle {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+            color: #667eea;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .subtitle.small {
+            font-size: 1.2rem;
+            opacity: 0.85;
+        }
+
+        .date {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Remove old album-art block in favor of cosmic visuals */
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #0f3460;
+            transform: translateY(-5px);
+        }
+
+        .skip-link {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 12px 30px;
+            border-radius: 25px;
+            background: rgba(102, 126, 234, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            cursor: pointer;
+            z-index: 1000;
+            display: inline-block;
+            white-space: nowrap;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .skip-link:hover {
+            color: white;
+            background: rgba(102, 126, 234, 0.5);
+            transform: translateX(-50%) translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        .skip-link:active {
+            transform: translateX(-50%) translateY(-1px);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        .waves {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .waves svg {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 200px;
+        }
+
+        .wave {
+            animation: wave 15s ease-in-out infinite;
+        }
+
+        @keyframes wave {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(-25%); }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 4rem;
+            }
+
+            .subtitle {
+                font-size: 2rem;
+            }
+
+            .album-art {
+                width: 300px;
+                height: 300px;
+            }
+
+            .album-art::after {
+                font-size: 4rem;
+            }
+
+            .date {
+                font-size: 1.2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 3rem;
+            }
+
+            .subtitle {
+                font-size: 1.5rem;
+            }
+
+            .album-art {
+                width: 250px;
+                height: 250px;
+            }
+
+            .album-art::after {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="landing">
+        <div class="waves">
+            <svg viewBox="0 0 1200 200">
+                <path fill="rgba(102, 126, 234, 0.1)" d="M0,100 C300,150 600,50 1200,100 L1200,200 L0,200 Z" class="wave"></path>
+            </svg>
+        </div>
+            
+            <!-- Capa do disco e barra de apoio com mesma largura/proporção -->
+            <div style="margin: 28px auto 0; width: 320px; max-width: 80vw; display:flex; flex-direction:column; align-items:center;">
+                <img src="images/lofi-io-cover.jpg.png" alt="Capa do álbum LO-FI...IO" style="width:100%; aspect-ratio:1; object-fit: cover; border-radius: 18px; box-shadow: 0 20px 60px rgba(0,0,0,0.45), 0 8px 24px rgba(120,140,255,0.25); border: 1px solid rgba(255,255,255,0.1); display:block;">
+
+                <!-- Barra de apoio com mesma largura da capa -->
+                <img src="images/barra%20de%20apoio.png" alt="Barra de Apoio" style="width:100%; height:auto; margin-top:12px; max-height:120px; object-fit:contain; display:block;">
+            </div>
+
+            <div class="cta-buttons">
+                <a href="pagina-lofi.html" class="btn btn-primary">Ouvir o Lançamento</a>
+                <a href="site.html#discography" class="btn btn-secondary">Ver Discografia</a>
+            </div>
+        </div>
+
+        <a href="site.html" class="skip-link">Pular anúncio →</a>
+
+        <div class="cosmos">
+            <canvas id="starfield"></canvas>
+            <div class="ring"></div>
+            <div class="planet"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="text-align: center;">
+                <p>&copy; 2025 Cello Dante. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Starfield
+        const canvas = document.getElementById('starfield');
+        const ctx = canvas ? canvas.getContext('2d') : null;
+        let stars = [];
+
+        function resizeCanvas() {
+            if (!canvas) return;
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            generateStars();
+        }
+
+        function generateStars() {
+            if (!canvas) return;
+            const area = canvas.width * canvas.height;
+            const density = 0.00012; // stars per pixel
+            const count = Math.min(400, Math.max(120, Math.floor(area * density)));
+            stars = new Array(count).fill(0).map(() => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: Math.random() * 1.2 + 0.2,
+                a: Math.random() * Math.PI * 2,
+                s: Math.random() * 0.015 + 0.005
+            }));
+        }
+
+        function drawStars() {
+            if (!ctx || !canvas) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (const star of stars) {
+                star.a += star.s;
+                const glow = (Math.sin(star.a) + 1) * 0.5; // 0..1
+                const alpha = 0.3 + glow * 0.7;
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.r + glow * 0.8, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${alpha})`;
+                ctx.fill();
+                // subtle blue tint halo
+                if (glow > 0.6) {
+                    ctx.beginPath();
+                    ctx.arc(star.x, star.y, star.r * 3, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(120, 140, 255, ${0.05 * glow})`;
+                    ctx.fill();
+                }
+            }
+            requestAnimationFrame(drawStars);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+        drawStars();
+
+        // Auto-redirect após 15 segundos
+        setTimeout(() => {
+            const shouldRedirect = confirm('Deseja ouvir agora o novo lançamento?');
+            if (shouldRedirect) {
+                window.location.href = 'pagina-lofi.html';
+            }
+        }, 15000);
+
+        // Garantir que o botão "Pular anúncio" funcione
+        document.querySelector('.skip-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.location.href = 'site.html';
+        });
+
+        // Animação suave ao carregar
+        window.addEventListener('load', () => {
+            document.querySelector('.container').style.animation = 'none';
+            setTimeout(() => {
+                document.querySelector('.container').style.animation = '';
+            }, 10);
+        });
+    </script>
+</body>
+</html>

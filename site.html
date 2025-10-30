@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cello Dante - Músico brasileiro que integra diversos estilos musicais, incluindo música brasileira, rock, eletrônico e world music.">
+    <meta name="keywords" content="Cello Dante, música brasileira, world music, rock, eletrônico, músico brasileiro">
+    <title>Cello Dante | Músico Brasileiro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/logotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="cosmic">
+    <div class="cosmos">
+        <canvas id="starfield-site"></canvas>
+        <svg class="constellations" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+            <g stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none">
+                <path d="M100 120 L220 200 L340 170 L460 260 L520 210"/>
+                <path d="M800 140 L880 220 L960 180 L1040 260"/>
+                <path d="M300 540 L380 600 L450 560 L520 640 L600 590"/>
+            </g>
+            <g fill="white">
+                <circle cx="100" cy="120" r="2"/><circle cx="220" cy="200" r="2"/><circle cx="340" cy="170" r="2"/>
+                <circle cx="460" cy="260" r="2"/><circle cx="520" cy="210" r="2"/>
+                <circle cx="800" cy="140" r="2"/><circle cx="880" cy="220" r="2"/>
+                <circle cx="960" cy="180" r="2"/><circle cx="1040" cy="260" r="2"/>
+                <circle cx="300" cy="540" r="2"/><circle cx="380" cy="600" r="2"/>
+                <circle cx="450" cy="560" r="2"/><circle cx="520" cy="640" r="2"/>
+                <circle cx="600" cy="590" r="2"/>
+            </g>
+        </svg>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logotipo.png" alt="Cello Dante">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#about" class="nav-link">Biografia</a></li>
+                <li><a href="#discography" class="nav-link">Discografia</a></li>
+                <li><a href="#events" class="nav-link">Shows</a></li>
+                <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-planets" aria-hidden="true">
+            <div class="planet big"></div>
+            <div class="ring"></div>
+            <div class="planet small"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Cello Dante</h1>
+            <p class="hero-subtitle">Onde a música encontra a alma</p>
+            <p class="hero-description">Integrando diversos estilos musicais em uma experiência única</p>
+            <div class="hero-buttons">
+                <a href="#discography" class="btn btn-primary">Descobrir Música</a>
+                <a href="#events" class="btn btn-secondary">Próximos Shows</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Biografia</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Cello Dante é um músico brasileiro que integra diversos estilos musicais, 
+                        incluindo música brasileira, rock, eletrônico e world music.
+                    </p>
+                    <p>
+                        Sua música é descrita como melódica, com digressões rítmicas que transportam 
+                        o ouvinte através de paisagens sonoras únicas. Em 2021, ele lançou "A Sombra e a Flor", 
+                        uma história musical baseada em Jung, e recentemente lançou "Vórtice" (2024/25), 
+                        também conceitual, aprofundando ainda mais sua narrativa musical.
+                    </p>
+                    <p>
+                        Com uma trajetória marcada pela inovação e pela integração de diferentes culturas 
+                        musicais, Cello Dante continua a explorar novas fronteiras sonoras, oferecendo 
+                        experiências musicais cativantes e emocionantes.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Spotify">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Apple Music">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.4 14.88c-.36.24-.66.42-1.02.48-.42.06-.78-.06-1.08-.3-.24-.18-.54-.54-.78-.84-.06-.12-.12-.24-.12-.42 0-.12.06-.18.12-.24l.36-.24c.12-.06.18-.12.36-.12.18 0 .24.06.42.12.3.12.54.24.78.36.48.24.84.42 1.14.42.36 0 .54-.24.54-.42 0-.12-.06-.24-.12-.3-.3-.24-.9-.48-1.5-.72-.9-.36-1.5-.78-1.92-1.2-.66-.66-.9-1.44-.72-2.34.12-.6.42-1.14.9-1.62.54-.54 1.2-.72 1.98-.6.36.06.72.18 1.08.3.3.12.48.18.6.18.12 0 .24-.06.36-.18.24-.24.48-.6.48-.84 0-.12-.06-.24-.12-.3-.48-.36-1.14-.6-1.92-.72-.84-.12-1.8 0-2.88.36-.84.96-1.5 1.8-1.98.72-.36 1.5-.48 2.34-.36.48.06.84.18 1.2.3.3.12.54.24.72.36.18.12.24.18.36.18.12 0 .24-.06.36-.18.24-.24.48-.6.48-.84 0-.12-.06-.24-.12-.3-.48-.36-1.14-.6-1.92-.72-.84-.12-1.8 0-2.88.36-.84.96-1.5 1.8-1.98.72-.36 1.5-.48 2.34-.36.72.06 1.26.3 1.62.72.36.42.48.9.36 1.44-.12.48-.36.84-.72 1.08-.54.36-1.26.54-2.16.54z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bio-timeline">
+                <div class="bio-item">
+                    <div class="bio-year">2025</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/disco-lofi.png">
+                            <img src="images/disco-lofi.png" alt="LO-FI...IO - 2025">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>LO-FI...IO</h4>
+                        <p>2025 - LO-FI...IO - Cd Lançado com recursos do FAC - Fundo de Apoio à Cultura do Distrito Federal e com produção de Ricardo Ponte.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2024/2025</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/vortice.png">
+                            <img src="images/vortice.png" alt="Vórtice - 2024/2025" style="width:100%; height:100%; object-fit:cover; display:block;">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Vórtice</h4>
+                        <p>Lança o Vórtice, com reflexões sobre a humanidade e influências da música brasileira, eletrônica, erudita, do rock e do jazz. O disco é dividido em 2 partes, ficando o Lado B com músicas mais longas, inspiradas no rock progressivo.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2021</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/disco a sombra e a flor.png">
+                            <img src="images/disco a sombra e a flor.png" alt="A Sombra e a Flor - 2021">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>A Sombra e a Flor</h4>
+                        <p>Lança o projeto <em>A Sombra e a Flor</em>.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2019</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_03.png">
+                            <img src="images/Biografia/biagrafia_03.png" alt="Produção e ilustrações - 2019">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Produção e ilustrações</h4>
+                        <p>Ricardo Ponte assume a produção do projeto e a maior parte das gravações são realizadas em seu estúdio. Também, convida o animador Douglas Santos para fazer as ilustrações de divulgação.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2018</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/174323319_923675955134610_2468419408343929619_n..jpg">
+                            <img src="images/174323319_923675955134610_2468419408343929619_n..jpg" alt="Início das gravações - 2018">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Início das gravações</h4>
+                        <p>Começam as gravações de <em>A Sombra e a Flor</em>, em sua própria casa. Lá, grava as flautas, a gaita, o acordeon e uma guitarra.</p>
+                        <p><strong>Gravado em Brasília</strong>, com Violão Yamaha e Microfones AKG C414 e Shure SM81.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2017</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_13.png">
+                            <img src="images/Biografia/biagrafia_13.png" alt="Conclusão da composição - 2017">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Conclusão da composição</h4>
+                        <p>No dia 12 de janeiro, após 14 meses, termina de compor o projeto, gerando 327 folhas de partitura e mais 40 de libreto.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2015</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_26.png">
+                            <img src="images/Biografia/biagrafia_26.png" alt="Retorno ao rock - 2015">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Retorno ao rock</h4>
+                        <p>Passa um ano sabático. Em novembro, após uma viagem com a família para os EUA, volta com uma Gibson na mão e anima-se a voltar o seu trabalho para o rock. No dia 13 desse mesmo mês começa a compor <em>A Sombra e a Flor</em>.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2014</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_19.png">
+                            <img src="images/Biografia/biagrafia_19.png" alt="Recital de formatura - 2014">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Recital de formatura</h4>
+                        <p>Apresenta o recital de formatura. No repertório, estão: Três <em>canções para Montserrat</em> (3 peças para violão solo), <em>La caminata y la epifania</em> (2 peças para xilofone, piano e contrabaixo), <em>The little impish boy plays xylo</em> (3 peças para xilofone solo), <em>Sonata para piano e violoncelo</em> e <em>Danças Macunaímicas</em> (3 peças para sopros – flauta, clarinete, oboé, fagote, 2 trompas, trompete e trombone – percussão e teclado).</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2009</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/87654216_626403147913865_8449829384326953285_n..jpg">
+                            <img src="images/87654216_626403147913865_8449829384326953285_n..jpg" alt="Família - 2009">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Família</h4>
+                        <p>Nasce João Marcelo, seu filho caçula.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2008</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/197843737_2978694299055135_2328594593158962565_n..jpg">
+                            <img src="images/197843737_2978694299055135_2328594593158962565_n..jpg" alt="Composição na UnB - 2008">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Composição na UnB</h4>
+                        <p>Ingressa no curso de bacharelado em composição musical, pela Universidade de Brasília, tendo como professores de composição, Sérgio Nogueira e Flávio Santos.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2005</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/21807038-2ad0-4fa2-a787-176d61f0dc16.jpg">
+                            <img src="images/21807038-2ad0-4fa2-a787-176d61f0dc16.jpg" alt="Primeira filha e ópera popular - 2005">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Primeira filha e ópera popular</h4>
+                        <p>Nasce Alice, sua primeira filha. Começa a compor o que seria uma "ópera popular", ou seja, uma narrativa cujo estilo musical mais se aproximaria do estilo de Elomar Figueira Mello e da música instrumental brasileira. Anos mais tarde, algumas das peças rascunhadas para esse projeto seriam incorporadas ao <em>A Sombra e a Flor</em>.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2003</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/199308803_1040879623387114_4909881520279281069_n..jpg">
+                            <img src="images/199308803_1040879623387114_4909881520279281069_n..jpg" alt="Escola de Choro e casamento - 2003">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Escola de Choro e casamento</h4>
+                        <p>Casa-se com Ana Montserrat, que lhe motivou constantemente em sua carreira musical. Entra na Escola de Choro Raphael Rabello, para continuar seus estudos em violão popular. Teve como professores, Everaldo Pinheiro e Fernando César.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">2001</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_31.png">
+                            <img src="images/Biografia/biagrafia_31.png" alt="Violão popular - 2001">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Violão popular</h4>
+                        <p>Começa a estudar violão popular, com Félix Júnior, direcionando seus estudos para compositores da música instrumental brasileira, como João Pernambuco, Dilermando Reis, Ernesto Nazareth e Guinga.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">1998</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_38.png">
+                            <img src="images/Biografia/biagrafia_38.png" alt="Corpo de Bombeiros - 1998">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Corpo de Bombeiros</h4>
+                        <p>Ingressa no Curso de Formação de Oficiais do Corpo de Bombeiros Militar do Distrito Federal, vivendo em regime de internato, por 3 anos. Nessa época, apaixona-se pela música instrumental brasileira e por Villa-Lobos.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">1996</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/WhatsApp Image 2025-10-30 at 00.23.32.jpeg">
+                            <img src="images/WhatsApp Image 2025-10-30 at 00.23.32.jpeg" alt="Primeiras aulas - 1996">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Primeiras aulas</h4>
+                        <p>Tem suas primeiras aulas de violão, com Daniel Sarkis, do Duo Mandrágora.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <div class="bio-year">1979</div>
+                    <div class="bio-media">
+                        <a class="bio-link" href="images/Biografia/biagrafia_45.png">
+                            <img src="images/Biografia/biagrafia_45.png" alt="Nascimento - 1979">
+                        </a>
+                    </div>
+                    <div class="bio-content">
+                        <h4>Nascimento</h4>
+                        <p>Nasce Marcelo Dantas Ramalho, em Brasília, no dia 07 de maio de 1979, filho de Vanda e Ernani.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discography Section -->
+    <section id="discography" class="discography">
+        <div class="container">
+            <h2 class="section-title">Discografia</h2>
+            <div class="albums-grid">
+                <a href="pagina-lofi.html" style="text-decoration: none; color: inherit;">
+                    <div class="album-card">
+                        <div class="album-cover" style="background-image: url('images/lofi-io-cover.jpg.png'); background-size: cover; background-position: center;">
+                            <div class="album-play-btn">▶</div>
+                            <div class="album-info-overlay">
+                                <h3>LO-FI...IO</h3>
+                                <p>2025</p>
+                            </div>
+                        </div>
+                        <div class="album-details">
+                            <h3>LO-FI...IO</h3>
+                            <p class="album-year">2025</p>
+                            <p class="album-description">Nova experiência sonora com atmosfera lo-fi vibrante</p>
+                            <div class="album-links">
+                                <span class="stream-link">Ver Detalhes</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="pagina-vortice.html" style="text-decoration: none; color: inherit;">
+                    <div class="album-card">
+                        <div class="album-cover" style="background-image: url('images/vorticapa.png'); background-size: cover; background-position: center;">
+                            <div class="album-play-btn">▶</div>
+                            <div class="album-info-overlay">
+                                <h3>Vórtice</h3>
+                                <p>2025</p>
+                            </div>
+                        </div>
+                        <div class="album-details">
+                            <h3>Vórtice</h3>
+                            <p class="album-year">2025</p>
+                            <p class="album-description">Uma jornada conceitual através de paisagens sonoras intensas</p>
+                            <div class="album-links">
+                                <span class="stream-link">Ver Detalhes</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="pagina-sombra-e-flor.html" style="text-decoration: none; color: inherit;">
+                    <div class="album-card">
+                        <div class="album-cover" style="background-image: url('images/capa%20a%20sombra%20e%20a%20flor.png'); background-size: cover; background-position: center;">
+                            <div class="album-play-btn">▶</div>
+                            <div class="album-info-overlay">
+                                <h3>A Sombra e a Flor</h3>
+                                <p>2021</p>
+                            </div>
+                        </div>
+                        <div class="album-details">
+                            <h3>A Sombra e a Flor</h3>
+                            <p class="album-year">2021</p>
+                            <p class="album-description">Uma história musical baseada em Jung</p>
+                            <div class="album-links">
+                                <span class="stream-link">Ver Detalhes</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2 class="section-title">Próximos Shows</h2>
+            <div class="events-timeline">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="date-day">01</span>
+                        <span class="date-month">Nov</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Brasília</h3>
+                        <p class="venue">Planetário de Brasília</p>
+                        <p class="event-description">Lançamento do álbum "LO-FI...IO"</p>
+                        <a href="#" class="event-btn">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/5.webp">
+                            <img src="images/5.webp" alt="Galeria imagem 5">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/6.webp">
+                            <img src="images/6.webp" alt="Galeria imagem 6">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/7.webp">
+                            <img src="images/7.webp" alt="Galeria imagem 7">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/9.JPG">
+                            <img src="images/9.JPG" alt="Galeria imagem 9">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/10.JPG">
+                            <img src="images/10.JPG" alt="Galeria imagem 10">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/11.png">
+                            <img src="images/11.png" alt="Galeria imagem 11">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/8.png">
+                            <img src="images/8.png" alt="Galeria imagem 8">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/1.jpg">
+                            <img src="images/1.jpg" alt="Galeria imagem 1">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <a class="gallery-link" href="images/4.webp">
+                            <img src="images/4.webp" alt="Galeria imagem 4">
+                            <div class="gallery-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox overlay -->
+    <div id="lightbox" class="lightbox-overlay" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Fechar">×</button>
+        <img src="" alt="">
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Entre em contato</h3>
+                    <p>Para contratações, parcerias ou qualquer dúvida, estamos à disposição!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Brasil</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                                <span>+55 61 9 8418-8434</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                                <span>cellodantemusic@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cello Dante</h3>
+                    <p>Explorando novos horizontes musicais</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#about">Biografia</a></li>
+                        <li><a href="#discography">Discografia</a></li>
+                        <li><a href="#events">Shows</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Conecte-se</h4>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/channel/UCyH8T7kGseuQidLPPSDElmg" aria-label="YouTube" target="_blank">YouTube</a>
+                        <a href="https://open.spotify.com/intl-pt/artist/34SstmGxZ30aJn5CjvPhun?si=7hmY7IKbRVG3qUqnEe6J-A&nd=1&dlsi=377e6c99860e4b25" aria-label="Spotify" target="_blank">Spotify</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                 <p>&copy; 2025 CELLO DANTE. TODOS OS DIREITOS RESERVADOS - Site Feito por Tiago Santos TG.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Starfield for site.html
+        (function() {
+            const canvas = document.getElementById('starfield-site');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let stars = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                const area = canvas.width * canvas.height;
+                const density = 0.0001;
+                const count = Math.min(450, Math.max(150, Math.floor(area * density)));
+                stars = new Array(count).fill(0).map(() => ({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 1.2 + 0.2,
+                    a: Math.random() * Math.PI * 2,
+                    s: Math.random() * 0.015 + 0.005
+                }));
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (const star of stars) {
+                    star.a += star.s;
+                    const glow = (Math.sin(star.a) + 1) * 0.5;
+                    const alpha = 0.25 + glow * 0.65;
+                    ctx.beginPath();
+                    ctx.arc(star.x, star.y, star.r + glow * 0.7, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+                    ctx.fill();
+                    if (glow > 0.6) {
+                        ctx.beginPath();
+                        ctx.arc(star.x, star.y, star.r * 3, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(120, 140, 255, ${0.05 * glow})`;
+                        ctx.fill();
+                    }
+                }
+                requestAnimationFrame(draw);
+            }
+
+            window.addEventListener('resize', resize);
+            resize();
+            draw();
+        })();
+    </script>
+    <script>
+    // Lightbox JS
+    (function(){
+      const lightbox = document.getElementById('lightbox');
+      if(!lightbox) return;
+      const lbImg = lightbox.querySelector('img');
+      const closeBtn = lightbox.querySelector('.lightbox-close');
+      function openLightbox(src, alt){ lbImg.src = src; lbImg.alt = alt||''; lightbox.classList.add('active'); lightbox.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+      function closeLightbox(){ lightbox.classList.remove('active'); lightbox.setAttribute('aria-hidden','true'); lbImg.src=''; document.body.style.overflow=''; }
+      document.querySelectorAll('.gallery-link, .bio-link').forEach(a=>{
+        a.addEventListener('click', function(e){ e.preventDefault(); const href = a.getAttribute('href'); const img = a.querySelector('img'); const alt = img? img.alt : ''; openLightbox(href, alt); });
+      });
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function(e){ if(e.target===lightbox) closeLightbox(); });
+      document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeLightbox(); });
+    })();
+    </script>
+</body>
+</html>
+

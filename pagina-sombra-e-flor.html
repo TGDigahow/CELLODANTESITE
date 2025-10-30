@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A Sombra e a Flor - Álbum do Cello Dante (2021)">
+    <title>A Sombra e a Flor | Cello Dante</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/logotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .album-hero {
+            height: 70vh;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: white;
+        }
+
+        .album-hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .album-hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            padding: 40px;
+        }
+
+        .album-hero-content h1 {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .album-hero-content .year {
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .album-hero-content .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .back-link {
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            z-index: 10;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            transform: translateX(-5px);
+        }
+
+        .album-detail-section {
+            padding: 80px 0;
+        }
+
+        .album-cover-large {
+            width: 100%;
+            max-width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            background-image: url('images/capa%20a%20sombra%20e%20a%20flor.png');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin: 0 auto 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .streaming-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .stream-btn {
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .stream-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.5);
+        }
+
+        .tracks-list {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        .track-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .track-item:hover {
+            background: white;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transform: translateX(10px);
+        }
+
+        .track-number {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 20px;
+            min-width: 40px;
+        }
+
+        .track-info {
+            flex: 1;
+        }
+
+        .track-info h4 {
+            margin-bottom: 5px;
+            color: var(--text-dark);
+        }
+
+        .track-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .track-duration {
+            color: var(--text-light);
+            margin-left: 20px;
+        }
+
+        .about-album {
+            background: var(--bg-light);
+            padding: 80px 0;
+        }
+
+        .about-album-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-album-content h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .about-album-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .album-hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .album-cover-large {
+                max-width: 100%;
+                height: 400px;
+            }
+
+            .back-link {
+                top: 20px;
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="album-hero">
+        <a href="site.html#discography" class="back-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            Voltar
+        </a>
+        <div class="album-hero-overlay"></div>
+        <div class="album-hero-content">
+            <h1>A Sombra e a Flor</h1>
+            <p class="year">Cello Dante • 2021</p>
+            <p class="tagline">Uma história musical baseada em Jung</p>
+        </div>
+    </div>
+
+    <section class="album-detail-section">
+        <div class="container">
+            <div class="album-cover-large"></div>
+            
+            <div class="streaming-links">
+                <a href="https://spotify.link/LQNDRXLrSXb" class="stream-btn">Escutar no Spotify</a>
+                <a href="#" class="stream-btn">Escutar no YouTube</a>
+            </div>
+
+            <div class="tracks-list">
+                <h3 style="text-align: center; margin-bottom: 30px; font-size: 2rem;">Faixas</h3>
+
+                <div class="track-item">
+                    <span class="track-number">01</span>
+                    <div class="track-info">
+                        <h4>A sombra de um homem</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">02</span>
+                    <div class="track-info">
+                        <h4>Estação blues</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">03</span>
+                    <div class="track-info">
+                        <h4>Homens-vermes</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">04</span>
+                    <div class="track-info">
+                        <h4>O instante I</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">05</span>
+                    <div class="track-info">
+                        <h4>O grito</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">06</span>
+                    <div class="track-info">
+                        <h4>Esculturas e vultos</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">07</span>
+                    <div class="track-info">
+                        <h4>O instante II</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">08</span>
+                    <div class="track-info">
+                        <h4>Blues da lama</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">09</span>
+                    <div class="track-info">
+                        <h4>Homens-germe</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">10</span>
+                    <div class="track-info">
+                        <h4>Espaço Mágico</h4>
+                    </div>
+                </div>
+
+                <div class="track-item">
+                    <span class="track-number">11</span>
+                    <div class="track-info">
+                        <h4>Memórias</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="about-album">
+        <div class="container">
+            <div class="about-album-content">
+                <h3>Sobre o Álbum</h3>
+                
+                <p>
+                    <strong>A Sombra e a Flor</strong> 
+                    <P>HISTÓRIA</P>
+                    
+                    "O pathos, concordavam eles, era a qualidade mais elevada da
+                    arte; um poema deve tocar o ouvinte fazendo-o perceber sua
+                    própria fraqueza, e deve estabelecer uma comparação entre a
+                    humanidade e as flores". (E.M. Forster)
+                    A sombra de um homem
+                    Há horas os grãos ardiam em seus pés. À deriva, num mar de dunas, todas vivas, a lhe
+                    indicarem rumo algum. Sem memória, não sabia dizer quem era ou o que ali fazia. Apenas, como
+                    num sonho, ele simplesmente despertou, andando no deserto.
+                    A essa altura, o cansaço já doía forte. Acima, um Sol, não mais a pino, mas ainda no
+                    prumo das duras horas:
+                    Sombra
+                    <p> FICHA TÉCNICA </p>
+                    A sombra de um homem
+                    Voz: André Fantom (interpretando a personagem "Sombra")
+                    Guitarras: Vini Pires
+                    Baixo: Renato Alves
+                    Programação de bateria: Ricardo Ponte
+                    Violão de nylon: Cello Dante
+                    Violoncelo: Nícolas Madalena
+                    Coro: André Fantom, Cello Dante, Chistian Dantas, Fernando Vaz
+                    Cordas e Programação de synths: Cello Dante
+                    Letra, música e arranjo: Cello Dante
+                    Produzido por: Ricardo Ponte e Cello Dante
+                    Gravação, mixagem e masterização: Ricardo Ponte (Brasília-DF, 2019)
+                    * Os violões foram gravados por Cello Dante (Brasília-DF, 2019)
+                </p>
+
+                <!-- Conceito Junguiano block removed as requested -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="text-align: center;">
+                <p>&copy; 2025 CELLO DANTE. TODOS OS DIREITOS RESERVADOS - Site Feito por Tiago Santos TG.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
